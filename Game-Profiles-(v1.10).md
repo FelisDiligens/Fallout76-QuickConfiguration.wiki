@@ -10,20 +10,20 @@
 
 ## How to switch profiles?
 To edit or select a different profile, click on the game edition icon in the lower left corner:\
-![https://i.imgur.com/HcZl8tQ.png](https://i.imgur.com/HcZl8tQ.png)
+![images/HcZl8tQ.png](images/HcZl8tQ.png)
 
 Then this window will appear:\
-![https://i.imgur.com/DIBiUdx.png](https://i.imgur.com/DIBiUdx.png)
+![images/DIBiUdx.png](images/DIBiUdx.png)
 
 From here, you can click on a profile on the left (under "Game") to select it.
 
 ## How to add a new profile?
 Click on "Add game":\
-![https://i.imgur.com/Rf71rxH.png](https://i.imgur.com/Rf71rxH.png)
+![images/Rf71rxH.png](images/Rf71rxH.png)
 
 ## How to rename or remove profiles?
 You can rename or remove profiles by **right-clicking** on them:\
-![https://i.imgur.com/qWeLdQo.png](https://i.imgur.com/qWeLdQo.png)
+![images/qWeLdQo.png](images/qWeLdQo.png)
 
 ## How to configure profiles?
 When you select a profile, you can edit the settings on the right.\

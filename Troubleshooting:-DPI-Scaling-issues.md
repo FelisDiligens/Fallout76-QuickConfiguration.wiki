@@ -4,21 +4,21 @@ It may also cause weird behavior, like drag&drop in the mod manager not working 
 This is because the tool currently doesn't handle scaling properly.
 
 ### Examples:
-<a href="https://i.imgur.com/YtuQvGp.png"><img src="https://i.imgur.com/YtuQvGp.png" height="200"></a>
-<a href="https://i.imgur.com/Mut671F.png"><img src="https://i.imgur.com/Mut671F.png" height="200"></a>
-<a href="https://i.imgur.com/DAPKl0i.png"><img src="https://i.imgur.com/DAPKl0i.png" height="200"></a>
-<a href="https://i.ibb.co/3Rg4m7Q/Screenshot-2022-06-23-020913.png"><img src="https://i.imgur.com/bq7Nu13.png"></a>
+<a href="images/YtuQvGp.png"><img src="images/YtuQvGp.png" height="200"></a>
+<a href="images/Mut671F.png"><img src="images/Mut671F.png" height="200"></a>
+<a href="images/DAPKl0i.png"><img src="images/DAPKl0i.png" height="200"></a>
+<a href="https://i.ibb.co/3Rg4m7Q/Screenshot-2022-06-23-020913.png"><img src="images/bq7Nu13.png"></a>
 
 <!--
 ### Warning message:
 I added a warning message to indicate that:
 
-![](https://i.imgur.com/U5Yfyql.png)
+![](images/U5Yfyql.png)
 -->
 
 ## How to fix scaling issues?
 ### Under Windows 10 (and newer):
-![](https://i.imgur.com/ZAjlK2S.png) ![](https://i.imgur.com/C1f6mNF.png)
+![](images/ZAjlK2S.png) ![](images/C1f6mNF.png)
 
 1. Go to the app directory
 2. Right-click on "Fo76ini.exe" and click "Properties"

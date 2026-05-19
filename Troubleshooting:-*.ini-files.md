@@ -1,7 +1,7 @@
 ## Couldn't parse *.ini files - What to do?
 
 **You may see this error message when starting the tool or switching profiles:**\
-![Screenshot](https://i.imgur.com/aVEdDeU.png)
+![Screenshot](images/aVEdDeU.png)
 
 The error message means that one of your *.ini files could not be read by the tool.\
 If you edited the file before, you might have introduced a typo.
@@ -13,7 +13,7 @@ If you edited the file before, you might have introduced a typo.
 ## Fixing the typo
 If you don't want to lose any settings, you'll need to fix the syntax error (aka. typo).\
 **You can click on "\\/ Show details" and then on "Open *.ini file in text editor":**\
-![Screenshot](https://i.imgur.com/xYSITig.png)
+![Screenshot](images/xYSITig.png)
 
 **To name a few typos:**
 

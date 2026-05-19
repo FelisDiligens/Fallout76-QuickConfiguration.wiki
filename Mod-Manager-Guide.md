@@ -39,7 +39,7 @@ I know this guide looks long and boring, but I recommend taking the time and rea
 ## 1. Before we start
 Before you can use the mod manager, you first need to pick the game path, if you haven't already:
 
-![GIF of editing a 'Game profile'](https://i.imgur.com/vzRVfzt.gif)  
+![GIF of editing a 'Game profile'](images/vzRVfzt.gif)  
 Click on "Attempt auto-detect" or on "..." to pick the path manually.  
 [Read more about profiles here.](https://github.com/FelisDiligens/Fallout76-QuickConfiguration/wiki/Game-Profiles)
 
@@ -48,11 +48,11 @@ If you have trouble finding the game location, see: [FAQ: Where is the Fallout76
 <hr>
 
 When you first start the mod manager, you'll be greeted with this window:  
-![Screenshot of mod manager](https://i.imgur.com/Qid7S2u.png)
+![Screenshot of mod manager](images/Qid7S2u.png)
 
 You might want to import mods you've already installed.  
 You can do this by clicking on "File → Import installed mods":  
-![Screenshot "File -> Import installed mods"](https://i.imgur.com/KDJtt9m.png)  
+![Screenshot "File -> Import installed mods"](images/KDJtt9m.png)  
 
 Ready to mod the game now? Good! Let's continue:
 
@@ -62,7 +62,7 @@ Alternatively, you can click on the ![add-archive-3-24.png](https://raw.githubus
 After importing a mod, the mod manager trys to auto-detect the correct installation options. You might need to set these options yourself, though.
 
 Once imported, when you click on a mod in the list, it will open the side panel:  
-![Screenshot of side panel](https://i.imgur.com/wfilRpl.png)  
+![Screenshot of side panel](images/wfilRpl.png)  
 From here, you can configure the mod.
 
 ## 3. Configure a mod
@@ -85,27 +85,27 @@ The mod manager gives you four options on how to install a mod:
 Let's look at these options in more detail:
 
 ### Installation option: Bundled
-![Install as: "Bundle into *.ba2 archives with other mods"](https://i.imgur.com/k7Ume0U.png)  
+![Install as: "Bundle into *.ba2 archives with other mods"](images/k7Ume0U.png)  
 If you select the this option, the mod will get bundled in `Bundled.ba2`, `Bundled - Textures.ba2`, or `Bundled - Sounds.ba2` files.  
 This option always works *(at least for mods that come as \*.ba2 files)*, but the deployment will take longer, as it rebuilds the bundled archives every time.
 
 ### Installation option: Separate archive
 If you decide to select this option, you'll get a few additional options:  
-![Install as: "Create separate *.ba2 archive"](https://i.imgur.com/U9YeJYx.png)
+![Install as: "Create separate *.ba2 archive"](images/U9YeJYx.png)
 
 Here, you can give the archive a name:  
-![https://i.imgur.com/AUdVp4f.png](https://i.imgur.com/AUdVp4f.png)
+![images/AUdVp4f.png](images/AUdVp4f.png)
 
 Also, you can select a preset. Since it is a mod that changes the **materials** of certain items _(it contains *.bgsm files)_,  
 you could select the preset "General / Interface / Materials / Animations" or just leave it on "Auto-detect":\
-![https://i.imgur.com/NYkhTRB.png](https://i.imgur.com/NYkhTRB.png)
+![images/NYkhTRB.png](images/NYkhTRB.png)
 
 You might want to check the "Freeze" checkbox as well.  
 As said, it'll then pack the archive only once. This will therefore make the deployment process quicker.
 
 ### Installation option: Loose files
 By the way, if you wonder about the "Copy loose files" option:  
-![https://i.imgur.com/AkfMm9Y.png](https://i.imgur.com/AkfMm9Y.png)
+![images/AkfMm9Y.png](images/AkfMm9Y.png)
 
 It only gives you the option to select the installation path relative to the game's directory. _("." being the Fallout76 folder)_  
 So, nothing too fancy.
@@ -120,9 +120,9 @@ The tool will try to detect if a mod hasn't been installed or setup correctly an
 However, it doesn't pick up on everything that could go wrong, so you have to make sure, you read the mod author's instructions carefully.
 
 Here's an example of how the warning might look like:  
-![Warning](https://i.imgur.com/1Y2LN26.png)  
+![Warning](images/1Y2LN26.png)  
 or:  
-![Hint](https://i.imgur.com/0tf4A4s.png)
+![Hint](images/0tf4A4s.png)
 
 ## 4. Deploy mods
 The final step is to deploy mods.  
@@ -133,14 +133,14 @@ It will also write all file names into Fallout76Custom.ini's "sResourceIndexFile
 
 ## How to get the pretty thumbnails in the side panel?
 Example:  
-![Pretty thumbnail in side panel](https://i.imgur.com/zVVPriH.png)
+![Pretty thumbnail in side panel](images/zVVPriH.png)
 
 1. You have to be logged in to NexusMods. See [NexusMods Integration](https://github.com/FelisDiligens/Fallout76-QuickConfiguration/wiki/NexusMods-Integration)
 2. Copy and paste the link of each mod into the "Webpage (URL)" textbox of the side panel  
    _(otherwise the tool doesn't know what to do with it)_  
-   !["Webpage (URL)" textbox](https://i.imgur.com/VF2rFQy.png)
+   !["Webpage (URL)" textbox](images/VF2rFQy.png)
 4. Click on "Tools → Update mod information"  
-!["Tools → Update mod information"](https://i.imgur.com/MupTPBY.png)
+!["Tools → Update mod information"](images/MupTPBY.png)
 
 ## How to check for updates?
 Same as [above](#how-to-get-the-pretty-thumbnails-in-the-side-panel), but you click on "Tools → Check for updates".  
@@ -150,10 +150,10 @@ As of now, you have to do so manually. It will not automatically check for updat
 
 ## How to update a mod?
 When an update is available *(and you use the NexusMods API)*, the title of the mod becomes pink:  
-![Update available for SFE](https://i.imgur.com/Kv9MRML.png)
+![Update available for SFE](images/Kv9MRML.png)
 
 Or if you use the "Compact" layout, the version becomes bold and pink:  
-![Version: 0.0.64 (0.0.65)](https://i.imgur.com/obtOMAS.png)
+![Version: 0.0.64 (0.0.65)](images/obtOMAS.png)
 
 
 There is no "auto-update" for mods. I suggest to update a mod this way:
@@ -164,12 +164,12 @@ There is no "auto-update" for mods. I suggest to update a mod this way:
 5. Click on "Set latest version" *(if you're using the NexusMods API)*.
 6. Deploy.
 
-![https://i.imgur.com/UfXUmvw.png](https://i.imgur.com/UfXUmvw.png)
+![images/UfXUmvw.png](images/UfXUmvw.png)
 
 ## How to change where mods are stored?
 
 You can pick where to store mods in the [profile options](https://github.com/FelisDiligens/Fallout76-QuickConfiguration/wiki/Game-Profiles).  
-![](https://i.imgur.com/At9dTDM.png)
+![](images/At9dTDM.png)
 
 If you already have mods installed, you'll have to move the folders to the new location.  
 By default, it stores mods in the game installation path.
@@ -214,7 +214,7 @@ _Tip: You can select multiple mods and perform actions in bulk. (Use Shift+Click
 ## Settings
 ### Mod list styles
 You can choose between a "Standard" and a "Compact" layout in the settings:  
-![Interface settings](https://i.imgur.com/Mqe2lWm.png)
+![Interface settings](images/Mqe2lWm.png)
 
 Try them out and see which one you like more.
 
@@ -222,12 +222,12 @@ Try them out and see which one you like more.
 You can pick whether the mod manager uses sResourceIndexFileList or sResourceArchive2List.  
 As far as I know, it makes no difference. Defaults to sResourceIndexFileList.
 
-![](https://i.imgur.com/JEvy5GI.png)
+![](images/JEvy5GI.png)
 
 ### Editing the resource list
 You cannot change the sResourceIndexFileList/sResourceArchive2List in the \*.ini file itself, because it will get overwritten by the mod manager.  
 Instead, you may change it from the settings tab of the mod manager:  
-![https://i.imgur.com/vshnspy.png](https://i.imgur.com/vshnspy.png)
+![images/vshnspy.png](images/vshnspy.png)
 
 * ⚠️ **Important:** The list entries are separated by new-lines, not commas! (This is to make it more readable)
 * "Clean list" will remove non-existing files.

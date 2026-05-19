@@ -10,10 +10,10 @@
 
 ## How to switch profiles?
 To edit or select a different profile, click on the game edition in the lower left corner:  
-![https://i.imgur.com/hziXFgT.png](https://i.imgur.com/hziXFgT.png)
+![images/hziXFgT.png](images/hziXFgT.png)
 
 Then you'll see this:  
-![https://i.imgur.com/AZXWWMi.png](https://i.imgur.com/AZXWWMi.png)
+![images/AZXWWMi.png](images/AZXWWMi.png)
 
 From here, you can click on a profile to select it.
 
@@ -21,13 +21,13 @@ After selecting it, you can edit or delete the profile.
 
 ## How to configure profiles?
 Select a profile and click "Edit profile". Then you'll see this:  
-![https://i.imgur.com/QPGwAlB.png](https://i.imgur.com/QPGwAlB.png)
+![images/QPGwAlB.png](images/QPGwAlB.png)
 
 This should be pretty self-explanatory.  
 Click on `← Save profile and back to selection` at the top to save any changes and reload the tool.
 
 However, if you check `☑ Show more options`, then...  
-![https://i.imgur.com/ZiuakcZ.png](https://i.imgur.com/ZiuakcZ.png)
+![images/ZiuakcZ.png](images/ZiuakcZ.png)
 
 ... you can tailor the profile to your needs. Here's a detailed explanation of every option:
 

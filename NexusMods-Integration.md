@@ -6,11 +6,11 @@ You can also endorse mods from within the mod manager.
 First, open [nexusmods.com](https://users.nexusmods.com/auth/sign_in) in your default web browser and log in, if you haven't already.
 
 Then go to the NexusMods tab:\
-![https://i.imgur.com/5l3IojP.png](https://i.imgur.com/5l3IojP.png)
+![images/5l3IojP.png](images/5l3IojP.png)
 
 From there, click on "Log in". This will open your web browser.\
 In your web browser, click on "Authorize":\
-![https://i.imgur.com/DoxfJQT.png](https://i.imgur.com/DoxfJQT.png)
+![images/DoxfJQT.png](images/DoxfJQT.png)
 
 After that, you should be logged in. Have fun. :)
 
@@ -31,7 +31,7 @@ The tool uses the API:
 ## What is the rate limit?
 The tool will display some information about your profile, if you're logged in. This is where you can check your rate limit:
 
-![https://i.imgur.com/kpYRBP3.png](https://i.imgur.com/kpYRBP3.png)
+![images/kpYRBP3.png](images/kpYRBP3.png)
 
 Every time the tool makes a request to the API, you'll use up a bit of your rate limit.\
 Once you used it up completely, you won't be able to access the API for a while until it resets.\

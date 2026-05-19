@@ -51,7 +51,7 @@ If you still can't find it, you can also open the folder via Steam:
 - Right-click the game and select "Properties".
 - Under "Local files" you'll find the button "Browse local files".
 
-[See screenshot](https://i.imgur.com/BfE4WLe.png)
+[See screenshot](images/BfE4WLe.png)
 
 ### How to completely disable mods?
 Check "Disable mods" and click on "Deploy". All mods will be removed.
@@ -59,7 +59,7 @@ Check "Disable mods" and click on "Deploy". All mods will be removed.
 ### What happens to mods I've installed manually?
 The tool won't touch these mods.\
 If you want to manage them, you can import them: File > Import installed mods\
-![Screenshot](https://i.imgur.com/qFKFRdn.png)
+![Screenshot](images/qFKFRdn.png)
 
 ### Does the mod manager work with Vortex / Nexus Mod Manager?
 The tool is designed to be used standalone. Using it in combination with Vortex or NMM might not work as well.\
@@ -86,7 +86,7 @@ There's a catch to this though. Since the tool will probably run in a separate [
 
 You can change the game installation path and \*.ini path in the profile's advanced settings:  
 Selected profile → Edit profile → ☑ Show more options → \*.ini path  
-![](https://i.imgur.com/sYyXKfi.png)
+![](images/sYyXKfi.png)
 
 The path to your game files may look somewhat like this:
 ```
